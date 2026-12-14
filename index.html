@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeafNotes 鈥?Calm, Fast Cloud Notes for Everyday Thinking</title>
+  <meta name="description" content="LeafNotes is a minimalist, local-first cloud notes workspace for personal knowledge, markdown writing, and cross-device sync.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    :root { --bg: #fafaf9; --card: #ffffff; --text: #1c1917; --muted: #57534e; --accent: #0f766e; --border: #e7e5e4; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { max-width: 980px; margin: 0 auto; padding: 24px 20px; display: flex; justify-content: space-between; align-items: center; }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 0.95rem; }
+    nav a:hover { color: var(--accent); }
+    .hero { max-width: 780px; margin: 56px auto 48px; padding: 0 20px; text-align: center; }
+    .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #ccfbf1; color: #115e59; font-size: 0.82rem; font-weight: 600; margin-bottom: 18px; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 18px; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 600px; margin: 0 auto 28px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn { padding: 11px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .grid { max-width: 980px; margin: 40px auto 64px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .changelog { max-width: 780px; margin: 0 auto 64px; padding: 0 20px; }
+    .changelog h2 { font-size: 1.35rem; margin-bottom: 16px; }
+    .release { border-left: 2px solid var(--border); padding-left: 16px; margin-bottom: 18px; }
+    .release time { font-size: 0.85rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 28px 20px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">LeafNotes</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#updates">Changelog</a>
+      <a href="mailto:hello@notes.66557.xyz">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="badge">v2.4 鈥?Markdown &amp; Sync Engine</span>
+      <h1>Write clearly. Keep every note fast and private.</h1>
+      <p class="lead">LeafNotes is a lightweight personal notebook built for engineers, researchers, and writers who prefer clean Markdown, instant search, and reliable multi-device synchronization.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#features">Explore Features</a>
+        <a class="btn btn-secondary" href="#updates">Release Notes</a>
+      </div>
+    </section>
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>Plain Markdown Files</h3>
+        <p>Every note is stored as standard Markdown with YAML frontmatter. Export your entire library in one click with zero vendor lock-in.</p>
+      </div>
+      <div class="card">
+        <h3>Instant Full-Text Search</h3>
+        <p>Filter thousands of documents by tags, backlinks, or headings in milliseconds鈥攅ven offline on desktop and mobile.</p>
+      </div>
+      <div class="card">
+        <h3>End-to-End Sync</h3>
+        <p>Incremental delta synchronization keeps your drafts up to date across laptop, tablet, and phone without conflicting copies.</p>
+      </div>
+    </section>
+    <section id="updates" class="changelog">
+      <h2>Recent Updates</h2>
+      <div class="release">
+        <time>December 2026 鈥?v2.4.1</time>
+        <p>Improved outline folding, added keyboard shortcuts for quick tag switching, and reduced memory footprint on large vaults.</p>
+      </div>
+      <div class="release">
+        <time>November 2026 鈥?v2.4.0</time>
+        <p>Introduced daily journal templates, split-pane preview mode, and faster incremental backup snapshots.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 LeafNotes Studio &middot; notes.66557.xyz
+  </footer>
+</body>
+</html>
